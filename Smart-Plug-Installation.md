@@ -17,6 +17,8 @@ Connect to the IP address of the smart plug and choose to update the firmware fr
 
 Change the URL to http://thehackbox.org/tasmota/release/tasmota-minimal.bin and update.
 
+Grab the ajl/ambient kettle branch of Tasmota from the repo here and built with Platform.io task tasmota->build
+
 After reboot connect again to the IP address and choose update again.
 
 Choose the local firmware.bin file that is output by the tasmota->build Platform.io task. NB If this is too big to upload you might need to gzip it.
