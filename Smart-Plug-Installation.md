@@ -21,4 +21,5 @@ After reboot connect again to the IP address and choose update again.
 
 Choose the local firmware.bin file that is output by the tasmota->build Platform.io task. NB If this is too big to upload you might need to gzip it.
 
+Connect to the IP again and go to the Tasmota console. Enter 'reset 1' to reset to new configuration settings.
 
