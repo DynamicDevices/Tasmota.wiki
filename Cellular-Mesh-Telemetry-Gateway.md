@@ -32,4 +32,27 @@ Feedback from the marketplace is that it is complicated to connect a device to a
 
 # A Gateway for secure IoT Sensor Telemetry
 
+We intend to support two variants of the Espressif ESP32 series microcontroller
+
+- [EP32-S3](https://www.espressif.com/en/products/socs/esp32-s3) supporting low power, 2.4GHz WiFi and Bluetooth 5 (LE)
+- [EP32-C6](https://www.espressif.com/en/news/ESP32_C6) supporting low power, IEEE 802.15.4, WiFi 6 and Bluetooth 5 (LE)
+
+This enables our cellular telemetry gateway to support a local population of IoT sensors over Bluetooth, WiFi and the 802.15.4 radio standard in a star topology and/or meshed mode.
+
+We intend to support three software stacks initially
+
+- Modified OpenSource Tasmota stack with cellular support
+- ESP32-SDK standard for 3rd Party Development
+- Matter Protocol Stack
+
+# Matter Protocol
+
+"Matter is built around a shared belief that smart home devices should be secure, reliable, and seamless to use. By building upon Internet Protocol (IP), Matter will enable communication across smart home devices, mobile app, and cloud services, and define a specific set of IP-based networking technologies for device certification."
+
+Support for the matter protocol will enable us to deploy our cellular mesh telemetry gateway into locations where it can then be connected to a wide-range of third party sensors, thus providing the key gateway component to a rich smart home / smart city sensor environment.
+
+# Next Steps
+
+[TBD]
+
  
