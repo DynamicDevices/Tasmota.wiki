@@ -57,7 +57,7 @@ Support for the matter protocol will enable us to deploy our cellular mesh telem
 
 ## Living Lab
 
-We see an opportunity here to test numbers CMTG units in a "Living Lab" environment to generate sensor telemtry data from Matter compatible sensors, and with the internal plug power sensing and power control capability.
+We see an opportunity here to test numbers CMTG units in a "Living Lab" environment to generate sensor telemetry data from Matter compatible sensors, and with the internal plug power sensing and power control capability.
 
 [TBD]
 
