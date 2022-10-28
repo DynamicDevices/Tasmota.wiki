@@ -30,7 +30,7 @@ Feedback from the marketplace is that it is complicated to connect a device to a
 
 - we are working with a major global cellular IoT data platform to provide devices with a lifetime amount of pre-provisioned data which means that issues around contract management for data usage are minimised. This platform allows us to aggregate data usage across devices and to determine "triggers" when usage hits unexpected levels in order to deal with issues before they become a problem.
 
-# A Gateway for secure IoT Sensor Telemetry
+# A Gateway for Secure IoT Sensor Telemetry
 
 We intend to support two variants of the Espressif ESP32 series microcontroller
 
@@ -48,6 +48,8 @@ We intend to support three software stacks initially
 # Matter Protocol
 
 "Matter is built around a shared belief that smart home devices should be secure, reliable, and seamless to use. By building upon Internet Protocol (IP), Matter will enable communication across smart home devices, mobile app, and cloud services, and define a specific set of IP-based networking technologies for device certification."
+
+See here for further [details](https://csa-iot.org/all-solutions/matter/).
 
 Support for the matter protocol will enable us to deploy our cellular mesh telemetry gateway into locations where it can then be connected to a wide-range of third party sensors, thus providing the key gateway component to a rich smart home / smart city sensor environment.
 
