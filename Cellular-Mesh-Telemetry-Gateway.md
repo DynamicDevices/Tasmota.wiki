@@ -53,13 +53,13 @@ We intend to support three software stacks initially
 
 See here for further [details](https://csa-iot.org/all-solutions/matter/).
 
-Support for the matter protocol will enable us to deploy our cellular mesh telemetry gateway into locations where it can then be connected to a wide-range of third party sensors, thus providing the key gateway component to a rich smart home / smart city sensor environment.
+Support for the Matter protocol will enable us to deploy our cellular mesh telemetry gateway into locations where it can then be connected to a wide-range of third party sensors, thus providing the key gateway component to a rich smart home / smart city sensor environment.
 
 # Next Steps
 
 ## Living Lab
 
-We see an opportunity here to test numbers CMTG units in a "Living Lab" environment to generate sensor telemetry data from Matter compatible sensors, and with the internal plug power sensing and power control capability.
+We see an opportunity here to test numbers of Cellular Mesh Telemetry Gateway (CMTG) devices in a "Living Lab" environment to generate sensor telemetry data from Matter compatible sensors, and with the internal plug power sensing and power control capability.
 
 [TBD]
 
