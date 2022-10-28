@@ -18,7 +18,7 @@ Historically we have been able to source rebranded white box Chinese manufacture
 
 In addition Tuya are reluctant to allow the replacement of their own firmware, which sends data through their own Chinese servers, with firmware which is not under their control. In the past it was possible to use their bootloader to replace their firmware with Tasmota but this is no longer possible with their newer firmware.
 
-We also have questions about the reliability and maintainability of these Chinese made plugs (e.g. internal fuse is not removable and CE certifications).
+We also have questions about the reliability and maintainability of these Chinese made plugs (e.g. internal fuse is not replaceable and CE certifications).
 
 All of the above lead us to wish to manufacture our own smart power sensing plug in the UK.
 
