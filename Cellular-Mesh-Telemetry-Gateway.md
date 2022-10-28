@@ -34,8 +34,8 @@ Feedback from the marketplace is that it is complicated to connect a device to a
 
 We intend to support two variants of the Espressif ESP32 series microcontroller
 
-- [EP32-S3](https://www.espressif.com/en/products/socs/esp32-s3) supporting low power, 2.4GHz WiFi and Bluetooth 5 (LE)
-- [EP32-C6](https://www.espressif.com/en/news/ESP32_C6) supporting low power, IEEE 802.15.4, WiFi 6 and Bluetooth 5 (LE)
+- [ESP32-S3](https://www.espressif.com/en/products/socs/esp32-s3) supporting low power, 2.4GHz WiFi and Bluetooth 5 (LE)
+- [ESP32-C6](https://www.espressif.com/en/news/ESP32_C6) supporting low power, IEEE 802.15.4, WiFi 6 and Bluetooth 5 (LE)
 
 This enables our cellular telemetry gateway to support a local population of IoT sensors over Bluetooth, WiFi and the 802.15.4 radio standard in a star topology and/or meshed mode.
 
