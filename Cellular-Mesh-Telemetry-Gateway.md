@@ -16,7 +16,7 @@ Tasmota requires use of an Espressif ESP8266 or ESP32 series microcontroller.
 
 Historically we have been able to source rebranded white box Chinese manufactured smart plugs made by Tuya and rebranded 2NICE, Avatar and many other brands. Tuya has now moved away from using ESP parts in favour of Realtek parts which we do not support.
 
-In addition Tuya are reluctant to allow the replacement of their own firmware, which sends data through their own Chinese servers, with firmware which is not under their control. In the past it was possible to use their bootloader to replace their firmware with Tasmota but this is no longer possible with their newer firmware.
+In addition Tuya are reluctant to allow the replacement of their own firmware, which sends data through their own servers in China, with firmware which is not under their control. In the past it was possible to use their bootloader to replace their firmware with Tasmota but this is no longer possible with their newer firmware.
 
 We also have questions about the reliability and maintainability of these Chinese made plugs (e.g. internal fuse is not replaceable and CE certifications).
 
