@@ -6,6 +6,8 @@ This is signaled through a monitoring plug and communicated via Wi-Fi to a paire
 
 For more details see our [explainer video](https://www.youtube.com/watch?v=oo9bA4kgZE8).
 
+<img src="https://user-images.githubusercontent.com/1537834/198579042-c5fb36d8-6ef9-4919-b121-e5fd00f5dc5c.png" width="200" height="200" />
+
 # Challenges
 
 We use a modified OpenSource smart home automation software stack called [Tasmota](https://tasmota.github.io/docs/). We feel this is a rich, mature smart home framework supporting secure MQTT based communications and is best-in-class.
