@@ -69,3 +69,12 @@ r = tcp.read()
 tcp.close()
 print(r)
 ```
+
+# Berry Cookbook
+
+Publish an MQTT message
+
+```
+import mqtt
+mqtt.publish("tele/tasmota_000110/Test", "A test")
+```
